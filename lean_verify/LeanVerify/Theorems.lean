@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms syngnathus_seahorse_custody_reentrancy_blocked
+#print axioms syngnathus_seahorse_custody_underpaid_rejected
+#print axioms syngnathus_seahorse_custody_zero_owner_rejected
+#print axioms syngnathus_seahorse_custody_mint_preserves_cap
+#print axioms syngnathus_seahorse_custody_mint_conserves_supply_diff
+end LeanVerify
